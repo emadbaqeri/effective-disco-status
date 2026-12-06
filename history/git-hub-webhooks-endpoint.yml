@@ -1,7 +1,7 @@
 url: https://disco-api.emaaad.com/webhooks/github
-status: up
-code: 405
-responseTime: 996
-lastUpdated: 2026-12-06T03:40:37.672Z
+status: down
+code: 522
+responseTime: 19532
+lastUpdated: 2026-12-06T09:41:21.270Z
 startTime: 2026-10-13T15:04:57.258Z
 generator: Upptime <https://github.com/upptime/upptime>

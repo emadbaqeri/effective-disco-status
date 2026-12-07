@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/disco.emaaad.com.ico",
     "slug": "web-app",
     "status": "down",
-    "uptime": "87.25%",
-    "uptimeDay": "99.74%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.97%",
-    "uptimeYear": "87.25%",
-    "time": 3999,
-    "timeDay": 10334,
-    "timeWeek": 3669,
-    "timeMonth": 2438,
-    "timeYear": 3999,
+    "uptime": "85.80%",
+    "uptimeDay": "8.97%",
+    "uptimeWeek": "87.00%",
+    "uptimeMonth": "95.99%",
+    "uptimeYear": "85.80%",
+    "time": 4255,
+    "timeDay": 19589,
+    "timeWeek": 5985,
+    "timeMonth": 3000,
+    "timeYear": 4255,
     "dailyMinutesDown": {
       "2026-10-29": 1395,
       "2026-10-28": 1440,
@@ -25,7 +25,8 @@
       "2026-10-23": 827,
       "2026-11-17": 54,
       "2026-11-16": 394,
-      "2026-12-06": 4
+      "2026-12-07": 449,
+      "2026-12-06": 862
     }
   },
   {
@@ -34,16 +35,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/disco-api.emaaad.com.ico",
     "slug": "api",
     "status": "down",
-    "uptime": "87.25%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "87.25%",
-    "time": 3973,
-    "timeDay": 10339,
-    "timeWeek": 3554,
-    "timeMonth": 2354,
-    "timeYear": 3973,
+    "uptime": "85.81%",
+    "uptimeDay": "9.05%",
+    "uptimeWeek": "87.01%",
+    "uptimeMonth": "95.99%",
+    "uptimeYear": "85.81%",
+    "time": 4228,
+    "timeDay": 19610,
+    "timeWeek": 5868,
+    "timeMonth": 2916,
+    "timeYear": 4228,
     "dailyMinutesDown": {
       "2026-10-29": 1395,
       "2026-10-28": 1440,
@@ -54,7 +55,8 @@
       "2026-10-23": 825,
       "2026-11-17": 54,
       "2026-11-16": 392,
-      "2026-12-06": 3
+      "2026-12-07": 449,
+      "2026-12-06": 861
     }
   },
   {
@@ -63,16 +65,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/disco.emaaad.com.ico",
     "slug": "api-reference",
     "status": "down",
-    "uptime": "87.26%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.98%",
-    "uptimeYear": "87.26%",
-    "time": 4490,
-    "timeDay": 10602,
-    "timeWeek": 4846,
-    "timeMonth": 3013,
-    "timeYear": 4490,
+    "uptime": "85.81%",
+    "uptimeDay": "9.14%",
+    "uptimeWeek": "87.02%",
+    "uptimeMonth": "96.00%",
+    "uptimeYear": "85.81%",
+    "time": 4734,
+    "timeDay": 19476,
+    "timeWeek": 7065,
+    "timeMonth": 3561,
+    "timeYear": 4734,
     "dailyMinutesDown": {
       "2026-10-29": 1395,
       "2026-10-28": 1440,
@@ -83,7 +85,8 @@
       "2026-10-23": 824,
       "2026-11-17": 54,
       "2026-11-16": 391,
-      "2026-12-06": 1
+      "2026-12-07": 449,
+      "2026-12-06": 860
     }
   },
   {
@@ -92,16 +95,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/disco-api.emaaad.com.ico",
     "slug": "git-hub-webhooks-endpoint",
     "status": "down",
-    "uptime": "87.26%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.99%",
-    "uptimeYear": "87.26%",
-    "time": 3845,
-    "timeDay": 10264,
-    "timeWeek": 3563,
-    "timeMonth": 2235,
-    "timeYear": 3845,
+    "uptime": "85.82%",
+    "uptimeDay": "9.22%",
+    "uptimeWeek": "87.03%",
+    "uptimeMonth": "96.00%",
+    "uptimeYear": "85.82%",
+    "time": 4101,
+    "timeDay": 19475,
+    "timeWeek": 5865,
+    "timeMonth": 2795,
+    "timeYear": 4101,
     "dailyMinutesDown": {
       "2026-10-29": 1395,
       "2026-10-28": 1440,
@@ -112,7 +115,8 @@
       "2026-10-23": 823,
       "2026-11-17": 54,
       "2026-11-16": 390,
-      "2026-12-06": 0
+      "2026-12-07": 449,
+      "2026-12-06": 859
     }
   }
 ]
